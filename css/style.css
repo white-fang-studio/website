@@ -101,6 +101,19 @@ p { margin: 0 0 1em; }
 .btn-ghost:hover { background: rgba(127, 208, 255, 0.14); box-shadow: 0 0 24px rgba(127, 208, 255, 0.2); }
 .btn-small { padding: 9px 18px; font-size: 14px; }
 
+/* store buttons */
+.store-btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-width: 196px; padding: 9px 22px; border-radius: 12px; border: 1px solid var(--line-strong); background: #040916; color: #fff; text-decoration: none; transition: transform .2s, box-shadow .2s, border-color .2s; }
+.store-btn svg { flex: none; }
+.store-btn span { display: flex; flex-direction: column; line-height: 1.15; text-align: left; }
+.store-btn small { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.store-btn b { font-family: var(--font-head); font-weight: 700; font-size: 19px; letter-spacing: 0.02em; }
+.store-badge { display: inline-block; align-self: center; line-height: 0; border-radius: 9px; transition: transform .2s, box-shadow .2s; }
+.store-badge img { height: 56px; width: auto; }
+.store-badge:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(59, 123, 255, 0.4); }
+.store-badge:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.store-btn.is-soon { cursor: default; border-style: dashed; background: rgba(4, 9, 22, 0.55); color: #c5d6f0; }
+.store-btn.is-soon small { color: var(--ice); }
+
 /* ---------- typography bits ---------- */
 .eyebrow { font-family: var(--font-head); font-weight: 600; font-size: 14px; letter-spacing: 0.32em; text-transform: uppercase; color: var(--ice); margin-bottom: 18px; display: flex; align-items: center; gap: 14px; }
 .eyebrow::before { content: ""; width: 34px; height: 2px; background: linear-gradient(90deg, transparent, var(--ice)); }
@@ -222,6 +235,7 @@ p { margin: 0 0 1em; }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 30px; }
 .site-footer p { margin: 0; color: var(--muted); font-size: 15px; }
 .site-footer .copy { font-size: 14px; }
+.site-footer .legal { width: 100%; font-size: 12px; opacity: 0.7; }
 
 /* ---------- lightbox ---------- */
 .lightbox { position: fixed; inset: 0; z-index: 200; background: rgba(3, 6, 16, 0.92); backdrop-filter: blur(6px); display: grid; place-items: center; padding: 24px; }
@@ -294,7 +308,7 @@ p { margin: 0 0 1em; }
   .section { padding: 76px 0; }
   .game-info { padding: 28px 22px; }
   .stats { gap: 24px; }
-  .btn { width: 100%; }
+  .btn, .store-btn { width: 100%; }
   .nav .btn-small { width: 100%; }
   .shots-head { margin-top: 50px; }
 }
